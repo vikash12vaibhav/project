@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View the photo gallery of CityCare Hospital including modern operation theatres, intensive care units, advanced diagnostics, and inpatient rooms.">
+  <title>Photo Gallery - CityCare Multi-Speciality Hospital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Announcement & Emergency Bar -->
+  <aside class="top-bar" aria-label="Emergency and Hours Announcement">
+    <div class="container top-bar-content">
+      <div class="top-bar-left">
+        <span>📍 104 Health Boulevard, Sector 12, New Delhi</span>
+        <span>🕒 OPD Hours: Mon - Sat: 8:00 AM - 8:00 PM</span>
+      </div>
+      <div class="top-bar-right">
+        <span class="badge-sdg">SDG 3: Good Health &amp; Well-Being</span>
+        <a href="tel:+911123456789" class="emergency-pill" aria-label="Emergency Hotline Phone Number">
+          🚨 24x7 Emergency: +91 11-2345-6789
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Site Header & Main Navigation -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" aria-label="CityCare Hospital Home">
+        <div class="brand-icon">+</div>
+        <div class="brand-text">
+          <h1>CityCare Hospital</h1>
+          <span>Excellence in Healthcare</span>
+        </div>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="departments.html">Departments</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li><a href="facilities.html">Facilities</a></li>
+          <li><a href="gallery.html" class="active">Gallery</a></li>
+          <li><a href="visiting.html">Visiting Info</a></li>
+          <li><a href="contact.html" class="nav-cta">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main>
+    <!-- Page Hero Banner -->
+    <section class="page-hero" aria-labelledby="gallery-title">
+      <div class="container">
+        <h1 id="gallery-title">Hospital Photo Gallery</h1>
+        <p>Take a virtual photographic tour through CityCare Hospital's clinical departments, surgical suites, and patient care wards.</p>
+      </div>
+    </section>
+
+    <!-- Gallery Grid Section (Module 2 Requirement with semantic <figure> & <figcaption>) -->
+    <section class="section">
+      <div class="container">
+        <header class="section-header">
+          <h2>Campus &amp; Clinical Facilities</h2>
+          <p>Each photograph highlights our commitment to patient safety, advanced technology, and clean medical environments.</p>
+        </header>
+
+        <div class="gallery-grid">
+          <!-- Item 1: Hospital Main Building -->
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1587351021759-3e566b6af7cc?auto=format&fit=crop&w=700&q=80" 
+                 alt="Exterior view of CityCare multi-speciality hospital building during daytime">
+            <figcaption>
+              <strong>Main Hospital Campus</strong>
+              <p>Modern 8-storey clinical building situated in Sector 12 with direct emergency ambulance access.</p>
+            </figcaption>
+          </figure>
+
+          <!-- Item 2: Modern Operation Theatre -->
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1551076805-e1869033e561?auto=format&fit=crop&w=700&q=80" 
+                 alt="Sterile modular operating theatre with surgical lighting and monitoring systems">
+            <figcaption>
+              <strong>Modular Operation Suite</strong>
+              <p>Laminar airflow surgical theatre equipped with computerized anesthesia delivery and surgical cameras.</p>
+            </figcaption>
+          </figure>
+
+          <!-- Item 3: Intensive Care Unit -->
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&w=700&q=80" 
+                 alt="Modern ICU critical care recovery ward with automated patient monitoring beds">
+            <figcaption>
+              <strong>Intensive Critical Care Unit (ICU)</strong>
+              <p>Equipped with motorized critical care beds, multipara monitors, and continuous oxygen supply.</p>
+            </figcaption>
+          </figure>
+
+          <!-- Item 4: Diagnostic Imaging Wing -->
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?auto=format&fit=crop&w=700&q=80" 
+                 alt="Patient undergoing scan in high-resolution MRI diagnostic suite">
+            <figcaption>
+              <strong>Advanced 3T MRI &amp; CT Center</strong>
+              <p>Quiet diagnostic suite engineered for low radiation scanning and high-definition anatomical imaging.</p>
+            </figcaption>
+          </figure>
+
+          <!-- Item 5: Automated Pathology Laboratory -->
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?auto=format&fit=crop&w=700&q=80" 
+                 alt="Technicians and automated analyzers in NABL accredited pathology lab">
+            <figcaption>
+              <strong>Central Pathology Laboratory</strong>
+              <p>Robotic barcode-tracked sample processing units delivering fast and highly reliable test reports.</p>
+            </figcaption>
+          </figure>
+
+          <!-- Item 6: Inpatient Deluxe Ward -->
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1512678080530-7760d81faba6?auto=format&fit=crop&w=700&q=80" 
+                 alt="Spacious private inpatient hospital recovery room with television and attendant couch">
+            <figcaption>
+              <strong>Private Inpatient Room</strong>
+              <p>Hygienic, comfortable patient room featuring attendant sofa-cum-bed, private restroom, and nurse call bell.</p>
+            </figcaption>
+          </figure>
+
+          <!-- Item 7: 24-Hour Pharmacy -->
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1586015555751-63bb77f4322a?auto=format&fit=crop&w=700&q=80" 
+                 alt="Hospital pharmacy counter with organized pharmaceutical medications">
+            <figcaption>
+              <strong>24/7 Outpatient Pharmacy</strong>
+              <p>Stocked with certified essential medicines, surgical dressings, and cold-chain vaccines.</p>
+            </figcaption>
+          </figure>
+
+          <!-- Item 8: Emergency Trauma & Ambulance Fleet -->
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1587745416684-47953f16f02f?auto=format&fit=crop&w=700&q=80" 
+                 alt="Emergency response ambulance stationed outside hospital casualty gate">
+            <figcaption>
+              <strong>Advanced Life Support Ambulances</strong>
+              <p>Mobile ICU ambulances ready for rapid dispatch across Delhi-NCR with paramedic teams.</p>
+            </figcaption>
+          </figure>
+
+          <!-- Item 9: Doctor Consultation Room -->
+          <figure class="gallery-item">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=700&q=80" 
+                 alt="Doctor consultation clinic room with examination bed and medical equipment">
+            <figcaption>
+              <strong>Outpatient Consultation Suite</strong>
+              <p>Private, sound-insulated consultation cabins for thorough doctor-patient diagnosis and discussion.</p>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>CityCare Hospital</h3>
+        <p>
+          Delivering ethical, accessible, and high-quality medical services to our community.
+          Dedicated to supporting UN Sustainable Development Goal 3 (Good Health and Well-Being).
+        </p>
+        <span class="badge-sdg">SDG 3 Partner</span>
+      </div>
+
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Hospital</a></li>
+          <li><a href="departments.html">Departments</a></li>
+          <li><a href="doctors.html">Doctor Profiles</a></li>
+          <li><a href="facilities.html">Facilities &amp; Infrastructure</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Visitor Support</h3>
+        <ul>
+          <li><a href="visiting.html">Visiting Hours &amp; Rules</a></li>
+          <li><a href="gallery.html">Hospital Photo Gallery</a></li>
+          <li><a href="contact.html">Contact &amp; Directions</a></li>
+          <li><a href="contact.html#enquiry-form">Submit Enquiry Form</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact &amp; Emergency</h3>
+        <p>104 Health Boulevard, Sector 12<br>New Delhi - 110001</p>
+        <p><strong>Emergency:</strong> +91 11-2345-6789</p>
+        <p><strong>Helpdesk:</strong> +91 11-2345-6700</p>
+        <p><strong>Email:</strong> helpdesk@citycarehospital.org</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 CityCare Hospital. Academic Project for Web Designing (DCSE0152).</p>
+      <p><em>Note: Demonstrative educational static website. Medical details are illustrative.</em></p>
+    </div>
+  </footer>
+
+</body>
+</html>

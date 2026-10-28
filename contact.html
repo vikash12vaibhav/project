@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact CityCare Multi-Speciality Hospital. Submit patient enquiries, view phone numbers, emergency hotlines, and hospital address.">
+  <title>Contact Us &amp; Enquiry - CityCare Multi-Speciality Hospital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Top Announcement & Emergency Bar -->
+  <aside class="top-bar" aria-label="Emergency and Hours Announcement">
+    <div class="container top-bar-content">
+      <div class="top-bar-left">
+        <span>📍 104 Health Boulevard, Sector 12, New Delhi</span>
+        <span>🕒 OPD Hours: Mon - Sat: 8:00 AM - 8:00 PM</span>
+      </div>
+      <div class="top-bar-right">
+        <span class="badge-sdg">SDG 3: Good Health &amp; Well-Being</span>
+        <a href="tel:+911123456789" class="emergency-pill" aria-label="Emergency Hotline Phone Number">
+          🚨 24x7 Emergency: +91 11-2345-6789
+        </a>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Site Header & Main Navigation -->
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand-logo" aria-label="CityCare Hospital Home">
+        <div class="brand-icon">+</div>
+        <div class="brand-text">
+          <h1>CityCare Hospital</h1>
+          <span>Excellence in Healthcare</span>
+        </div>
+      </a>
+
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="departments.html">Departments</a></li>
+          <li><a href="doctors.html">Doctors</a></li>
+          <li><a href="facilities.html">Facilities</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="visiting.html">Visiting Info</a></li>
+          <li><a href="contact.html" class="active nav-cta">Contact Us</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main>
+    <!-- Page Hero Banner -->
+    <section class="page-hero" aria-labelledby="contact-title">
+      <div class="container">
+        <h1 id="contact-title">Contact &amp; Patient Enquiry Desk</h1>
+        <p>Get in touch with our administrative staff, medical coordinators, or emergency desk. We are here to help you 24 hours a day.</p>
+      </div>
+    </section>
+
+    <!-- Contact & Enquiry Layout (Module 2 Requirement) -->
+    <section class="section">
+      <div class="container">
+        <!-- Educational Static Form Notice -->
+        <div class="callout">
+          <h4>ℹ️ Front-End Demonstration Notice</h4>
+          <p>
+            As noted in the project syllabus, this is a static front-end HTML/CSS form designed for interface demonstration
+            and W3C form compliance. Fields feature HTML5 client-side validations; actual backend transmission would connect to a web server in future modules.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Column 1: Contact Form -->
+          <div class="form-card" id="enquiry-form">
+            <h2>Send Us an Enquiry</h2>
+            <p class="text-muted" style="margin-bottom: 1.5rem;">Fill out this form for general information, doctor consultation queries, or feedback.</p>
+
+            <form action="#" method="post">
+              <!-- Full Name Field -->
+              <div class="form-group">
+                <label for="fullname">Full Name <span class="required" aria-hidden="true">*</span></label>
+                <input type="text" id="fullname" name="fullname" class="form-control" placeholder="e.g. Sujal Sharma" required>
+              </div>
+
+              <!-- Email Field -->
+              <div class="form-group">
+                <label for="email">Email Address <span class="required" aria-hidden="true">*</span></label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="name@example.com" required>
+              </div>
+
+              <!-- Phone Number Field -->
+              <div class="form-group">
+                <label for="phone">Phone / Mobile Number <span class="required" aria-hidden="true">*</span></label>
+                <input type="tel" id="phone" name="phone" class="form-control" placeholder="+91 98765 43210" pattern="[0-9+ -]{10,15}" required>
+              </div>
+
+              <!-- Department Selector -->
+              <div class="form-group">
+                <label for="department">Select Department <span class="required" aria-hidden="true">*</span></label>
+                <select id="department" name="department" class="form-control" required>
+                  <option value="" disabled selected>-- Choose Clinical Department --</option>
+                  <option value="cardiology">Cardiology</option>
+                  <option value="neurology">Neurology &amp; Neurosurgery</option>
+                  <option value="orthopedics">Orthopedics &amp; Joint Replacement</option>
+                  <option value="pediatrics">Pediatrics &amp; Child Health</option>
+                  <option value="general-medicine">General Medicine</option>
+                  <option value="gynecology">Obstetrics &amp; Gynaecology</option>
+                  <option value="radiology">Radiology &amp; Diagnostics</option>
+                  <option value="general-inquiry">General Hospital Inquiry</option>
+                </select>
+              </div>
+
+              <!-- Subject Field -->
+              <div class="form-group">
+                <label for="subject">Subject / Inquiry Topic <span class="required" aria-hidden="true">*</span></label>
+                <input type="text" id="subject" name="subject" class="form-control" placeholder="e.g. OPD Timings for Dr. Arvind Sharma" required>
+              </div>
+
+              <!-- Message / Inquiry Area -->
+              <div class="form-group">
+                <label for="message">Detailed Message <span class="required" aria-hidden="true">*</span></label>
+                <textarea id="message" name="message" class="form-control" placeholder="Type your message, query, or request here..." required></textarea>
+              </div>
+
+              <!-- Consent Checkbox -->
+              <div class="form-group" style="display: flex; align-items: flex-start; gap: 0.5rem;">
+                <input type="checkbox" id="consent" name="consent" style="margin-top: 0.25rem;" required>
+                <label for="consent" style="font-weight: normal; font-size: 0.85rem; color: var(--text-muted); margin: 0;">
+                  I agree to provide my contact information for the hospital administration team to respond to my enquiry.
+                </label>
+              </div>
+
+              <!-- Form Buttons -->
+              <div style="display: flex; gap: 1rem; margin-top: 1.5rem; flex-wrap: wrap;">
+                <button type="submit" class="btn btn-primary">Submit Enquiry</button>
+                <button type="reset" class="btn btn-secondary" style="background-color: #f1f5f9; border-color: #cbd5e1;">Clear Form</button>
+              </div>
+            </form>
+          </div>
+
+          <!-- Column 2: Hospital Contact & Address Details -->
+          <div class="contact-info-card">
+            <h2>Hospital Directory</h2>
+            <p class="text-muted">Direct contact points for fast communication and emergency assistance.</p>
+
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">📍</div>
+              <div class="info-text">
+                <h4>Hospital Campus Address</h4>
+                <p>CityCare Multi-Speciality Hospital<br>104 Health Boulevard, Sector 12<br>New Delhi, 110001, India</p>
+                <p><small class="text-muted">Landmark: Opposite Central Green Park</small></p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true" style="background-color: var(--accent-emergency-bg); color: var(--accent-emergency);">🚨</div>
+              <div class="info-text">
+                <h4>24x7 Emergency Trauma Helpline</h4>
+                <p><strong><a href="tel:+911123456789" style="color: var(--accent-emergency); font-size: 1.05rem;">+91 11-2345-6789</a></strong></p>
+                <p>Ambulance Dispatch: +91 11-2345-6790</p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">☎️</div>
+              <div class="info-text">
+                <h4>General OPD &amp; Help Desk</h4>
+                <p>Board Line: <a href="tel:+911123456700">+91 11-2345-6700</a></p>
+                <p>Appointments: <a href="tel:+911123456701">+91 11-2345-6701</a></p>
+                <p><small class="text-muted">Lines open: Mon – Sat, 8:00 AM – 8:00 PM</small></p>
+              </div>
+            </div>
+
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true">✉️</div>
+              <div class="info-text">
+                <h4>Email Communication</h4>
+                <p>General Inquiries: <a href="mailto:info@citycarehospital.org">info@citycarehospital.org</a></p>
+                <p>Patient Care: <a href="mailto:helpdesk@citycarehospital.org">helpdesk@citycarehospital.org</a></p>
+              </div>
+            </div>
+
+            <!-- Direction Guidelines Box -->
+            <div style="background-color: var(--bg-light); padding: 1.25rem; border-radius: var(--radius-sm); border: 1px dashed var(--border-color); margin-top: 1.5rem;">
+              <h4 style="margin-bottom: 0.5rem;">🚆 How to Reach Us</h4>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0 0 0.5rem 0;">
+                <strong>Metro Station:</strong> Central Health Line Station (Gate No. 2, 400m away).
+              </p>
+              <p style="font-size: 0.85rem; color: var(--text-muted); margin: 0;">
+                <strong>Bus Stop:</strong> Sector 12 Hospital Terminal (Routes 412, 534, 781).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <h3>CityCare Hospital</h3>
+        <p>
+          Delivering ethical, accessible, and high-quality medical services to our community.
+          Dedicated to supporting UN Sustainable Development Goal 3 (Good Health and Well-Being).
+        </p>
+        <span class="badge-sdg">SDG 3 Partner</span>
+      </div>
+
+      <div class="footer-col">
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Hospital</a></li>
+          <li><a href="departments.html">Departments</a></li>
+          <li><a href="doctors.html">Doctor Profiles</a></li>
+          <li><a href="facilities.html">Facilities &amp; Infrastructure</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Visitor Support</h3>
+        <ul>
+          <li><a href="visiting.html">Visiting Hours &amp; Rules</a></li>
+          <li><a href="gallery.html">Hospital Photo Gallery</a></li>
+          <li><a href="contact.html">Contact &amp; Directions</a></li>
+          <li><a href="contact.html#enquiry-form">Submit Enquiry Form</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact &amp; Emergency</h3>
+        <p>104 Health Boulevard, Sector 12<br>New Delhi - 110001</p>
+        <p><strong>Emergency:</strong> +91 11-2345-6789</p>
+        <p><strong>Helpdesk:</strong> +91 11-2345-6700</p>
+        <p><strong>Email:</strong> helpdesk@citycarehospital.org</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; 2026 CityCare Hospital. Academic Project for Web Designing (DCSE0152).</p>
+      <p><em>Note: Demonstrative educational static website. Medical details are illustrative.</em></p>
+    </div>
+  </footer>
+
+</body>
+</html>
